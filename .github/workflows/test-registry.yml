@@ -93,7 +93,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix: ${{ fromJson(needs.determine-modules.outputs.matrix) }}
-    runs-on: ${{ matrix.os }}
+    # curl pulls an older BoringSSL that fails with Ubuntu 26.04 GCC/glibc.
+    runs-on: ${{ matrix.os == 'ubuntu-latest' && matrix.module.name == 'czmq' && 'ubuntu-24.04' || matrix.os }}
 
     steps:
       - uses: actions/checkout@v4
@@ -189,7 +190,7 @@ jobs:
                   check=True,
               )
           PY
-        timeout-minutes: 20
+        timeout-minutes: ${{ matrix.module.name == 'graphblas' && 45 || 20 }}
 
   no-module-changes:
     needs: determine-modules

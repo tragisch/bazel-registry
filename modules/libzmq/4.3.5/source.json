@@ -4,7 +4,7 @@
     "integrity": "sha256-ZlPvWRDxeVSGH+cjMuaLA8puTZxxYOs6jeWlqRO/q0M=",
     "strip_prefix": "zeromq-4.3.5",
     "overlay": {
-        "BUILD.bazel": "sha256-CvRvPlgN8ec/+vBwnUYeC0KUHUqiYf0TT49Yulb4Jt0="
+        "BUILD.bazel": "sha256-m7wKYH+xUrXxQswPn+tIEmAjFjOnKU9fHAHwyLiWgQY="
     },
     "patches": {
         "zeromq-bazel-support.patch": "sha256-wDlAZQG7NwuyXZZ9hUyzozqHelr0EANPksgJXYsORPo="
