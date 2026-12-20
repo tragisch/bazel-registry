@@ -5,6 +5,6 @@
     "strip_prefix": "mpc-0.9.0",
     "license": "BSD-3-Clause",
     "overlay": {
-        "BUILD.bazel": "sha256-RBOD0emVEHU5Kw07sIsSdXxaDobjmyPKlZuE+TO7vSE="
+        "BUILD.bazel": "sha256-6FayNjhljn+kH0hjSCyWu2sF9hscjgronYoGHTJEF/A="
     }
 }

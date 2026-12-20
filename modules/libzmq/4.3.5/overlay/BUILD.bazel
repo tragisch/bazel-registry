@@ -278,8 +278,6 @@ cc_library(
     visibility = ["//visibility:public"],
     deps = [
         ":sha1",
-        "@boringssl//:crypto",
-        "@boringssl//:ssl",
         "@libsodium",
     ] + select({
         "@platforms//os:windows": [":wepoll"],

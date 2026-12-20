@@ -9,7 +9,6 @@ cc_library(
         "-O3",
         "-g",
         "-Wall",
-        "-Werror",
         "-Wextra",
         "-Wformat=2",
         "-Wshadow",

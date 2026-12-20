@@ -8,10 +8,10 @@
         "linux"
     ],
     "overlay": {
-        "BUILD.bazel": "sha256-Cnfz3oc5JZMxRaUNJbg3aActcUnXO2Nr33Mzt4dfz9o=",
+        "BUILD.bazel": "sha256-2hVl81ApvbfbKVF172KRAWHdPzfTyBzmCoAfj1BMB8c=",
         "bazel/BUILD.bazel": "sha256-CgmiOL1nT76Qd6G0Bg2mwakFf+tR/pyzyJOAjfO4/ME=",
         "bazel/config.h": "sha256-Z3HK1P7P3fTEZQyyxWTkyixZ+F2sspSgdoMqyrBowts=",
-        "bazel/config_haswell.h": "sha256-7rIXzAXXVzGE6vLNEdym2KDLMfQPSpCdlE9Ir+ak3Kc=",
+        "bazel/config_haswell.h": "sha256-zcjGUpEkYphRh6ZNKCRwOj9RSYCEmNAEMySxYDR/WfQ=",
         "bazel/lapack_ilaenv_stub.c": "sha256-rZibjj2eLnmO6qB44QYpotuU5J+XhbkYqd5jGKKJTcc=",
         "bazel/memory_stub.c": "sha256-nNnBWS1KvSCT8Sz2l1zwOCStQpDfAnJvZGnhKjSKWTc=",
         "bazel/openblas_cblas_smoke_test.c": "sha256-Yxc/EcK7JX+JStqgly8k48tx4/wv32m6x1+gCojiUUE=",
